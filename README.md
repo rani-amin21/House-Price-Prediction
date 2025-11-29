@@ -2,6 +2,7 @@
 <img width="1498" height="917" alt="Homepage" src="https://github.com/user-attachments/assets/ecc3dfca-1f8d-4cd1-9b61-3ef63687a41f" />
 
 🏠 HomeValueAI – House Price Prediction Web App 
+
 🔥 Powered by ML Regression Model + Flask + Modern JS Frontend
 
 This project is an end-to-end Property Price Prediction and Analysis Web Application that estimates the market value of a home based on key features such as square feet, location, BHK, and bathrooms. The UI is built as a modern single-page web app (HomeValueAI) with a glassmorphism-style design and dynamic prediction flow.
@@ -15,6 +16,7 @@ The frontend communicates with endpoints like /get_location_names and /predict_h
 Built using: Python, Flask, scikit-learn, NumPy, Pandas, HTML, CSS, JavaScript
 
 🚀 Features
+
 ✔ Modern HomeValueAI branded UI with glassmorphism layout and background 
 ✔ Property form with inputs for Square Feet, Location, BHK, Bathrooms
 ✔ Dynamically loaded location list from /get_location_names API 
@@ -26,6 +28,7 @@ Built using: Python, Flask, scikit-learn, NumPy, Pandas, HTML, CSS, JavaScript
 ✔ JS class-based architecture (PropertyPricePredictor) to manage all UI & API logic 
 
 🧠 Tech Stack
+
 Component	Technology Used
 Frontend UI -	HTML, CSS, JavaScript (single-page UI)
 Backend -	Flask (Python)
@@ -35,6 +38,7 @@ Visualization	- Matplotlib / Seaborn
 Scaling	- StandardScaler / MinMaxScaler 
 
 ▶️ How to Run the Project Locally
+
 ✅ Step 1: Clone this repository
 git clone <your_repo_url>
 cd HomeValueAI-Property-Price-Prediction-and-Analysis
@@ -42,7 +46,6 @@ cd HomeValueAI-Property-Price-Prediction-and-Analysis
 ✅ Step 2: Create and activate a virtual environment
 python -m venv venv
 venv/Scripts/activate        # Windows
-# source venv/bin/activate   # macOS / Linux
 
 ✅ Step 3: Install dependencies
 pip install -r requirements.txt
@@ -60,12 +63,15 @@ http://127.0.0.1:5000/
 Now you can use the HomeValueAI interface to test predictions.
 
 📊 Output Preview
+
 After submitting the form, the app shows:
 Estimated Value in INR with Indian formatting (eg. ₹85,50,000)
 
 🤝 Developer 
+
 Rani Amin
 
 📬 Feedback & Contributions
+
 💡 Suggestions, issues, and pull requests are always welcome!
 If you have ideas to improve HomeValueAI, feel free to open an issue or contribute to the codebase.
