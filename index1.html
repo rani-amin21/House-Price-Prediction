@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeValueAI - Property Price Prediction</title>
+    <link rel="stylesheet" href="style1.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Background -->
+    <div class="background-container">
+        <div class="background-image"></div>
+        <div class="background-overlay"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>HomeValueAI</h1>
+                    <p>Intelligent Property Valuation</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Predict Your Home's Value</h2>
+                <p>Get an instant estimate of your property's market value using our advanced AI-powered prediction model</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="form-container">
+                <!-- Property Form -->
+                <div class="card property-form">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <i class="fas fa-calculator"></i>
+                            Property Details
+                        </div>
+                        <p class="card-description">Enter your property information to get a price estimate</p>
+                    </div>
+                    <div class="card-content">
+                        <form id="propertyForm">
+                            <div class="form-group">
+                                <label for="sqft">
+                                    <i class="fas fa-home"></i>
+                                    Square Feet
+                                </label>
+                                <input type="number" id="sqft" name="sqft" placeholder="e.g., 1200" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    Location
+                                </label>
+                                <select id="location" name="location" required>
+                                    <option value="">Select location</option>
+                                    <option value="loc_adyar, chennai">Adyar, Chennai</option>
+                                    <option value="loc_andheri, mumbai">Andheri, Mumbai</option>
+                                    <option value="loc_bandra, mumbai">Bandra, Mumbai</option>
+                                    <option value="loc_baner, pune">Baner, Pune</option>
+                                    <option value="loc_banjara hills, hyderabad">Banjara Hills, Hyderabad</option>
+                                    <option value="loc_behala, kolkata">Behala, Kolkata</option>
+                                    <option value="loc_bopal, ahmedabad">Bopal, Ahmedabad</option>
+                                    <option value="loc_dwarka, delhi">Dwarka, Delhi</option>
+                                    <option value="loc_electronic city, bangalore">Electronic City, Bangalore</option>
+                                    <option value="loc_gachibowli, hyderabad">Gachibowli, Hyderabad</option>
+                                    <option value="loc_garia, kolkata">Garia, Kolkata</option>
+                                    <option value="loc_indiranagar, bangalore">Indiranagar, Bangalore</option>
+                                    <option value="loc_juhu, mumbai">Juhu, Mumbai</option>
+                                    <option value="loc_karol bagh, delhi">Karol Bagh, Delhi</option>
+                                    <option value="loc_kothrud, pune">Kothrud, Pune</option>
+                                    <option value="loc_kukatpally, hyderabad">Kukatpally, Hyderabad</option>
+                                    <option value="loc_madhapur, hyderabad">Madhapur, Hyderabad</option>
+                                    <option value="loc_marathahalli, bangalore">Marathahalli, Bangalore</option>
+                                    <option value="loc_navrangpura, ahmedabad">Navrangpura, Ahmedabad</option>
+                                    <option value="loc_new town, kolkata">New Town, Kolkata</option>
+                                    <option value="loc_omr, chennai">OMR, Chennai</option>
+                                    <option value="loc_powai, mumbai">Powai, Mumbai</option>
+                                    <option value="loc_rohini, delhi">Rohini, Delhi</option>
+                                    <option value="loc_sg highway, ahmedabad">SG Highway, Ahmedabad</option>
+                                    <option value="loc_saket, delhi">Saket, Delhi</option>
+                                    <option value="loc_salt lake, kolkata">Salt Lake, Kolkata</option>
+                                    <option value="loc_satellite, ahmedabad">Satellite, Ahmedabad</option>
+                                    <option value="loc_t. nagar, chennai">T. Nagar, Chennai</option>
+                                    <option value="loc_velachery, chennai">Velachery, Chennai</option>
+                                    <option value="loc_viman nagar, pune">Viman Nagar, Pune</option>
+                                    <option value="loc_wakad, pune">Wakad, Pune</option>
+                                    <option value="loc_whitefield, bangalore">Whitefield, Bangalore</option>
+                                    <option value="loc_other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bhk">
+                                    <i class="fas fa-bed"></i>
+                                    Bedrooms (BHK)
+                                </label>
+                                <select id="bhk" name="bhk" required>
+                                    <option value="">Number of bedrooms</option>
+                                    <option value="1">1 BHK</option>
+                                    <option value="2">2 BHK</option>
+                                    <option value="3">3 BHK</option>
+                                    <option value="4">4 BHK</option>
+                                    <option value="5">5+ BHK</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bathroom">
+                                    <i class="fas fa-bath"></i>
+                                    Bathrooms
+                                </label>
+                                <select id="bathroom" name="bathroom" required>
+                                    <option value="">Number of bathrooms</option>
+                                    <option value="1">1 Bathroom</option>
+                                    <option value="2">2 Bathrooms</option>
+                                    <option value="3">3 Bathrooms</option>
+                                    <option value="4">4 Bathrooms</option>
+                                    <option value="5">5+ Bathrooms</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="predict-btn" id="predictBtn">
+                                <i class="fas fa-chart-line"></i>
+                                Predict Price
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Price Display -->
+                <div class="card price-display">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <i class="fas fa-chart-line"></i>
+                            Price Prediction
+                        </div>
+                        <p class="card-description">AI-powered market value estimation</p>
+                    </div>
+                    <div class="card-content">
+                        <div id="priceResult" class="price-result hidden">
+                            <div class="price-main">
+                                <p class="price-label">Estimated Value</p>
+                                <p class="price-value" id="priceValue">₹0</p>
+                            </div>
+                            <div class="price-details" style="display: flex; justify-content: center;">
+                                <div class="price-detail">
+                                    <p class="detail-label">Location</p>
+                                    <span class="location-badge" id="locationBadge">-</span>
+                                </div>
+                            </div>
+                            <div class="disclaimer">
+                                <p class="disclaimer-title">Disclaimer</p>
+                                <p>This is an estimated value based on the provided information. Actual market prices may vary based on additional factors like property condition, market trends, and local amenities.</p>
+                            </div>
+                        </div>
+                        <div id="emptyState" class="empty-state">
+                            <div class="empty-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <p>Fill in the property details to see your price prediction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h3>Why Choose HomeValueAI?</h3>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h4>Instant Predictions</h4>
+                    <p>Get accurate price estimates in seconds using advanced algorithms</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Market Insights</h4>
+                    <p>Based on current market trends and location data</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h4>Comprehensive Analysis</h4>
+                    <p>Considers multiple factors for accurate valuations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script1.js"></script>
+</body>
+</html>
